@@ -1,0 +1,13 @@
+{
+	"required": true,
+	"package": "com.playerfire.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"client": [
+		"AtlasManagerMixin",
+		"FlameFeatureRendererMixin",
+		"TextureAtlasMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

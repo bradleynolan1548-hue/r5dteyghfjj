@@ -1,0 +1,6 @@
+{
+	"sources": [
+		{ "type": "minecraft:single", "resource": "playerfire:block/player_fire_0" },
+		{ "type": "minecraft:single", "resource": "playerfire:block/player_fire_1" }
+	]
+}

@@ -1,0 +1,22 @@
+{
+	"schemaVersion": 1,
+	"id": "playerfire",
+	"version": "1.0.0",
+	"name": "Player Fire Fix",
+	"description": "Always shows the fire overlay on players, even when your resource pack makes fire invisible. Only affects fire on players; every other fire keeps using your pack.",
+	"authors": ["You"],
+	"license": "MIT",
+	"environment": "client",
+	"mixins": [
+		{
+			"config": "playerfire.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.18.0",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
